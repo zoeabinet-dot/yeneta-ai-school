@@ -1,0 +1,58 @@
+# Version control
+.git
+.gitignore
+
+# Virtual environments
+.venv
+venv
+env
+
+# Node modules (will be installed in container)
+node_modules
+
+# Build outputs
+dist
+
+# IDE
+.idea
+.vscode
+.zencoder
+.zenflow
+
+# Python cache
+__pycache__
+*.pyc
+*.pyo
+
+# Testing
+tests
+test-results
+playwright-report
+playwright.config.ts
+
+# Documentation (not needed in image)
+*.md
+!README.md
+
+# Debug/temp files
+debug_*
+check_*
+read_*
+verify_*
+temp_*
+*_output.*
+
+# OS files
+desktop.ini
+.DS_Store
+Thumbs.db
+
+# Dev database
+yeneta_backend/db.sqlite3
+
+# Large ML models (already in public/)
+yolo11n.onnx
+yolo11n.pt
+
+# Gemini brain artifacts
+.gemini
